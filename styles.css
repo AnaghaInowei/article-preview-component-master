@@ -30,7 +30,6 @@ section {
     font-family: 'Manrope', sans-serif;
     background-color: hsl(0, 0%, 100%);
     border-radius: 10px;
-    overflow: hidden;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
     width: 90%;
     margin: 0 auto;
@@ -66,6 +65,23 @@ section {
     flex-shrink: 0;
     background-color: hsl(210, 46%, 95%);
     padding: 10px;
+}
+
+.share-icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 1rem;
 }
 
 @media (max-width: 768px) {
